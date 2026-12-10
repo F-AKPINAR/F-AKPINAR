@@ -33,7 +33,7 @@
 - Konsepti, görev mimarisini ve sistem tasarımını önerdim.
 - 3, 5 ve 8 sondalı ağlar için Monte Carlo saçılım analizi ve ödünleşim (trade) çalışması yaptım.
 
-#### [TEKNOFEST Yarışma Asistanı](https://github.com/F-AKPINAR/teknofest-competition-assistant) · T3 Yapay Zekâ Creathon finalisti
+#### [TEKNOFEST Yarışma Asistanı](https://github.com/F-AKPINAR/teknofest-yarisma-asistani) · T3 Yapay Zekâ Creathon finalisti
 Yarışmacıların sorularını yalnızca resmi şartnamelerden yanıtlayan, madde numarasını kaynak gösteren ve emin olmadığında soruyu bir insana aktaran RAG tabanlı bir asistan. Takımı yönettim ve sistemi baştan sona geliştirdim.
 `Cloudflare Workers` `Workers AI (bge-m3, Llama 3.3 70B)` `Vectorize` `D1` `TypeScript` · [**Canlı demo**](https://yarismalar-asistani.farukakpinar301.workers.dev)
 
@@ -42,7 +42,7 @@ Haberleşme ve veri sorumlusuyum. Hava aracı, kara aracı ve yer kontrol istasy
 - **Jetson Orin Nano** görev bilgisayarı ile **Cube Orange+** otopilot arasında RFD900+ telemetri bağlantısı
 - Rota ve engel haritasını havadan karaya aktaran veri akışının tanımlanması, **ROS 2 / Gazebo** entegrasyonu
 
-#### [ABB IRB 120 robot kolu · ROS 2 + Gazebo](https://github.com/F-AKPINAR/abb_irb120_ros2)
+#### [ABB IRB 120 robot kolu · ROS 2 + Gazebo](https://github.com/F-AKPINAR/abb-irb120-robot-kolu-ros2)
 6 eksenli endüstriyel robot kolunun URDF modeli, Gazebo simülasyonu ve Python ile yazılmış basit bir al-bırak hareket döngüsü. ROS 2 öğrenme sürecimin ilk projesi.
 
 #### Sabit kanat ve VTOL İHA tasarımı · TEKNOFEST Uluslararası İHA, ODTÜ VTOL finalisti
