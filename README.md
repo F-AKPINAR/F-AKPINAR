@@ -16,7 +16,7 @@
 ### Hakkımda
 
 - Gaziantep Üniversitesi **Uçak Mühendisliği** 3. sınıf öğrencisiyim (2023 – 2028).
-- **77. Uluslararası Astronotik Kongresi'nde (IAC 2026, Antalya)** Mars iniş alanı seçimi üzerine sunulan bildirinin birinci yazarıyım.
+- **77. Uluslararası Uzay Kongresi'nde (IAC 2026, Antalya)** Mars iniş alanı seçimi üzerine sunulan bildirinin birinci yazarıyım.
 - Üniversitemizin havacılık ve teknoloji kulübü **Gazi Uzay**'da sabit kanat ve VTOL İHA projelerinde yapısal ve aerodinamik analiz yapıyorum.
 - **TEKNOFEST 2026 İleri Otonom Sistemler**, **ODTÜ VTOL Hava Aracı Yarışması (Boeing sponsorluğunda)** ve **T3 Vakfı Yapay Zekâ Creathon** (76 takım arasından 14 finalist) yarışmalarında finale kaldım.
 - **T3 Vakfı** Özdemir Bayraktar Milli Teknoloji Bursu kapsamında eğitmen-mentor bursiyeriyim; Deneyap Teknoloji Atölyeleri'nde uygulamalı mühendislik dersleri veriyorum.
