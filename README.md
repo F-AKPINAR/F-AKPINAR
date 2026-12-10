@@ -1,61 +1,64 @@
-<h1 align="center">Hi, I'm Ömer Faruk Akpınar 👋</h1>
+<h1 align="center">Ömer Faruk Akpınar</h1>
 
 <p align="center">
-  <b>Aerospace Engineering student @ Gaziantep University</b><br>
-  UAV aerodynamics & structures · autonomous systems · space mission design
+  <b>Gaziantep Üniversitesi · Uçak Mühendisliği öğrencisi</b><br>
+  İHA aerodinamiği ve yapıları · otonom sistemler · uzay görevi tasarımı
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/%C3%B6mer-faruk-akpinar-520828284"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:farukakpinar301@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://img.shields.io/badge/Gaziantep,_Türkiye-555555?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location">
+  <a href="mailto:farukakpinar301@gmail.com"><img src="https://img.shields.io/badge/E--posta-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-posta"></a>
+  <img src="https://img.shields.io/badge/Gaziantep,_Türkiye-555555?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Konum">
 </p>
 
 ---
 
-### 🛩️ About me
+### Hakkımda
 
-- 🎓 3rd-year **Aerospace Engineering** student at Gaziantep University (2023 – 2028)
-- 🚀 First author of a paper presented at the **77th International Astronautical Congress (IAC 2026, Antalya)** on Mars landing-site selection
-- ✈️ Structural & aerodynamic analyst at **Gazi Uzay**, the university's aerospace and technology club, working on fixed-wing and VTOL UAVs
-- 🏆 Finalist at **TEKNOFEST 2026 Advanced Autonomous Systems**, **METU VTOL Aircraft Competition (Boeing-sponsored)** and the **T3 Foundation AI Creathon** (14 finalists out of 76 teams)
-- 🧑‍🏫 **T3 Foundation** instructor-mentor scholar (Özdemir Bayraktar National Technology Scholarship), teaching hands-on engineering at Deneyap Technology Workshops
-- 🎯 Currently diving deeper into **ROS 2, multi-UAV autonomy and swarm systems**
-- 💼 Looking for a **summer 2027 internship** in aerospace or the defense industry
+- Gaziantep Üniversitesi **Uçak Mühendisliği** 3. sınıf öğrencisiyim (2023 – 2028).
+- **77. Uluslararası Astronotik Kongresi'nde (IAC 2026, Antalya)** Mars iniş alanı seçimi üzerine sunulan bildirinin birinci yazarıyım.
+- Üniversitemizin havacılık ve teknoloji kulübü **Gazi Uzay**'da sabit kanat ve VTOL İHA projelerinde yapısal ve aerodinamik analiz yapıyorum.
+- **TEKNOFEST 2026 İleri Otonom Sistemler**, **ODTÜ VTOL Hava Aracı Yarışması (Boeing sponsorluğunda)** ve **T3 Vakfı Yapay Zekâ Creathon** (76 takım arasından 14 finalist) yarışmalarında finale kaldım.
+- **T3 Vakfı** Özdemir Bayraktar Milli Teknoloji Bursu kapsamında eğitmen-mentor bursiyeriyim; Deneyap Teknoloji Atölyeleri'nde uygulamalı mühendislik dersleri veriyorum.
+- Şu sıralar **ROS 2, çoklu İHA otonomisi ve sürü sistemleri** üzerine çalışıyorum.
+- **2027 yazı** için havacılık veya savunma sanayisinde staj arıyorum.
 
 ---
 
-### 📌 Featured work
+### Öne çıkan çalışmalar
 
-#### 🔴 Mars landing-site selection · IAC 2026 (first author)
+#### Mars iniş alanı seçimi · IAC 2026 (birinci yazar)
 **A Deployable Micro-Probe (SeedSat) Network for Pre-Landing Site Selection: Mission Architecture and System-Level Trade Study for Martian Missions**
-*IAF Space Exploration Symposium · IAC-26,A3,IP,86,x110151 · supported by TÜBİTAK 4001-A*
-- Proposed the concept, mission architecture and system design
-- Monte Carlo dispersion analysis and trade study for 3-, 5- and 8-probe networks
+*IAF Space Exploration Symposium · IAC-26,A3,IP,86,x110151 · TÜBİTAK 4001-A desteğiyle*
+- Konsepti, görev mimarisini ve sistem tasarımını önerdim.
+- 3, 5 ve 8 sondalı ağlar için Monte Carlo saçılım analizi ve ödünleşim (trade) çalışması yaptım.
 
-#### 🤖 [TEKNOFEST Competition Assistant](https://github.com/F-AKPINAR/teknofest-competition-assistant) · T3 AI Creathon finalist
-A source-grounded RAG assistant that answers competitors' questions only from the official specifications, cites the clause number and hands the question to a human when it is not confident. I led the team and built the system end to end.
-`Cloudflare Workers` `Workers AI (bge-m3, Llama 3.3 70B)` `Vectorize` `D1` `TypeScript` · [**Live demo**](https://yarismalar-asistani.farukakpinar301.workers.dev)
+#### [TEKNOFEST Yarışma Asistanı](https://github.com/F-AKPINAR/teknofest-competition-assistant) · T3 Yapay Zekâ Creathon finalisti
+Yarışmacıların sorularını yalnızca resmi şartnamelerden yanıtlayan, madde numarasını kaynak gösteren ve emin olmadığında soruyu bir insana aktaran RAG tabanlı bir asistan. Takımı yönettim ve sistemi baştan sona geliştirdim.
+`Cloudflare Workers` `Workers AI (bge-m3, Llama 3.3 70B)` `Vectorize` `D1` `TypeScript` · [**Canlı demo**](https://yarismalar-asistani.farukakpinar301.workers.dev)
 
-#### 🛰️ UAV–UGV–GCS communication architecture · TEKNOFEST 2026 Advanced Autonomous Systems finalist
-Communication and data lead. I designed the data link between the aerial vehicle, the ground vehicle and the ground control station.
-- RFD900+ telemetry between a **Jetson Orin Nano** mission computer and a **Cube Orange+** autopilot
-- Defined the data flow that transfers the route and obstacle map from air to ground, with **ROS 2 / Gazebo** integration
+#### İHA–İKA–YKİ haberleşme mimarisi · TEKNOFEST 2026 İleri Otonom Sistemler finalisti
+Haberleşme ve veri sorumlusuyum. Hava aracı, kara aracı ve yer kontrol istasyonu arasındaki veri bağlantısını tasarladım.
+- **Jetson Orin Nano** görev bilgisayarı ile **Cube Orange+** otopilot arasında RFD900+ telemetri bağlantısı
+- Rota ve engel haritasını havadan karaya aktaran veri akışının tanımlanması, **ROS 2 / Gazebo** entegrasyonu
 
-#### ✈️ Fixed-wing & VTOL UAV design · TEKNOFEST International UAV, METU VTOL finalist
-Aerodynamic analysis lead.
-- Selected the **Curtis C-72** airfoil based on L/D, stall behaviour and pitching moment, and analysed it in **XFLR5** at operational Reynolds numbers
-- Sized the wing loading at 69.2 N/m² for a 3 kg aircraft and chose a horizontal tail volume coefficient of 0.487 for longitudinal stability
-- Built composite molds and parts with vacuum-assisted resin infusion
+#### [ABB IRB 120 robot kolu · ROS 2 + Gazebo](https://github.com/F-AKPINAR/abb_irb120_ros2)
+6 eksenli endüstriyel robot kolunun URDF modeli, Gazebo simülasyonu ve Python ile yazılmış basit bir al-bırak hareket döngüsü. ROS 2 öğrenme sürecimin ilk projesi.
 
-#### 🛡️ [My Cybersecurity Journey](https://github.com/F-AKPINAR/my-cybersecurity-journey)
-A weekly learning journal from the Türkiye Siber Vatan program: networking, Linux, Nmap, Wireshark, Metasploit. I'm interested in the security of autonomous and networked systems.
+#### Sabit kanat ve VTOL İHA tasarımı · TEKNOFEST Uluslararası İHA, ODTÜ VTOL finalisti
+Aerodinamik analiz sorumlusuyum.
+- Kaldırma/sürükleme oranı, perdövites davranışı ve yunuslama momentine göre **Curtis C-72** kanat profilini seçtim; **XFLR5** ile operasyonel Reynolds sayılarında analiz ettim.
+- 3 kg'lık uçak için kanat yükünü 69,2 N/m² olarak boyutlandırdım; boylamasına kararlılık için yatay kuyruk hacim katsayısını 0,487 seçtim.
+- Vakum destekli reçine infüzyonu ile kompozit kalıp ve parçalar ürettim.
+
+#### [Siber Güvenlik Yolculuğum](https://github.com/F-AKPINAR/siber-guvenlik-yolculugum)
+Türkiye Siber Vatan Programı kapsamında tuttuğum haftalık öğrenme günlüğü: ağ, Linux, Nmap, Wireshark, Metasploit, web güvenliği. Otonom ve ağ bağlantılı sistemlerin güvenliğiyle ilgileniyorum.
 
 ---
 
-### 🧰 Tools & technologies
+### Araçlar ve teknolojiler
 
-**Autonomy & robotics**<br>
+**Otonomi ve robotik**<br>
 ![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white)
 ![Gazebo](https://img.shields.io/badge/Gazebo-F58113?style=flat-square&logoColor=white)
 ![MAVLink](https://img.shields.io/badge/MAVLink-0B3D91?style=flat-square&logoColor=white)
@@ -65,7 +68,7 @@ A weekly learning journal from the Türkiye Siber Vatan program: networking, Lin
 ![Raspberry Pi](https://img.shields.io/badge/Raspberry_Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
 
-**Design & analysis**<br>
+**Tasarım ve analiz**<br>
 ![SolidWorks](https://img.shields.io/badge/SolidWorks-DA291C?style=flat-square&logo=dassaultsystemes&logoColor=white)
 ![CATIA](https://img.shields.io/badge/CATIA-005386?style=flat-square&logo=dassaultsystemes&logoColor=white)
 ![Fusion 360](https://img.shields.io/badge/Fusion_360-F58220?style=flat-square&logo=autodesk&logoColor=white)
@@ -73,7 +76,7 @@ A weekly learning journal from the Türkiye Siber Vatan program: networking, Lin
 ![XFLR5](https://img.shields.io/badge/XFLR5-2F5597?style=flat-square&logoColor=white)
 ![SolidWorks Simulation](https://img.shields.io/badge/SolidWorks_Simulation-B22222?style=flat-square&logoColor=white)
 
-**Software & AI**<br>
+**Yazılım ve yapay zekâ**<br>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white)
@@ -83,19 +86,19 @@ A weekly learning journal from the Türkiye Siber Vatan program: networking, Lin
 
 ---
 
-### 📜 Certificates
+### Sertifikalar
 
-| Certificate | Date |
+| Sertifika | Tarih |
 |---|---|
-| IAC 2026: Participation & Paper Presentation (IAF) | Oct 2026 |
-| TEKNOFEST 2026 Southeast: Advanced Autonomous Systems, Finalist | Oct 2026 |
-| TEKNOFEST 2026 Southeast: Volunteer Appreciation | Oct 2026 |
-| Python Programming, Scratch to Advanced (Udemy, 40+ h) | Oct 2026 |
-| Defense Industry 101 (SSB & YÖK, Defense Industry Academy) | Jun 2026 |
-| METU VTOL Aircraft Competition: Participation | Sep 2025 |
+| IAC 2026: Katılım ve Bildiri Sunumu (IAF) | Ekim 2026 |
+| TEKNOFEST 2026 Güneydoğu: İleri Otonom Sistemler, Finalist | Ekim 2026 |
+| TEKNOFEST 2026 Güneydoğu: Gönüllü Teşekkür Belgesi | Ekim 2026 |
+| Sıfırdan İleri Seviyeye Python Programlama (Udemy, 40+ saat) | Ekim 2026 |
+| Savunma Sanayii 101 (SSB ve YÖK, Savunma Sanayii Akademisi) | Haziran 2026 |
+| ODTÜ VTOL Hava Aracı Yarışması: Katılım | Eylül 2025 |
 
 ---
 
 <p align="center">
-  <i>🌍 Languages: Turkish (native) · English (B1)</i>
+  <i>Diller: Türkçe (ana dil) · İngilizce (B1)</i>
 </p>
